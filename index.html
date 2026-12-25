@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
-<meta name="description" content="Chandan Sarkar — Senior Procurement Officer and Buyer, Food & Non-Food Category Specialist based in Abu Dhabi, UAE. Group procurement for all APEX group companies — AED 3.8 million+ monthly purchasing. 10 years across UAE, Qatar and India, including ADNOC offshore supply and FIFA World Cup Qatar 2022.">
+<meta name="description" content="Chandan Sarkar — Senior Procurement Officer and Buyer, Food & Non-Food Category Specialist based in Abu Dhabi, UAE. Group procurement for all APEX group companies across 31 active locations — AED 3.8 million+ monthly purchasing. 10 years across UAE, Qatar and India, including ADNOC offshore supply and FIFA World Cup Qatar 2022.">
 <meta name="author" content="Chandan Sarkar">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="https://sarkarchandan406-sudo.github.io/">
@@ -537,6 +537,94 @@ footer .logo:hover{transform:scale(1.12) rotate(-3deg)}
 .apex-certs{margin-top:22px;color:var(--muted);line-height:1.7}
 @media (max-width:980px){.apex-grid{grid-template-columns:1fr}}
 @media (max-width:640px){.apex-role{grid-template-columns:1fr}}
+
+/* Locations I purchase for: animated supply chart */
+.loc-panel{margin-top:38px;border-radius:30px;color:#fff;overflow:hidden;position:relative;
+  background:
+    radial-gradient(42% 34% at 88% 6%,rgba(242,198,109,.18),transparent 70%),
+    radial-gradient(38% 32% at 6% 92%,rgba(94,234,212,.15),transparent 70%),
+    linear-gradient(rgba(167,243,234,.055) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(167,243,234,.055) 1px,transparent 1px),
+    linear-gradient(140deg,#0e4a52,#08262d 62%);
+  background-size:auto,auto,72px 72px,72px 72px,auto;
+  border:1px solid rgba(242,198,109,.35);box-shadow:var(--shadow)}
+.loc-head{display:flex;flex-wrap:wrap;align-items:center;gap:18px 40px;
+  padding:clamp(28px,4.5vw,44px) clamp(24px,4.5vw,48px) 8px}
+.loc-big{display:flex;align-items:baseline;gap:16px}
+.loc-big b{font-family:"Playfair Display",serif;font-size:clamp(3.6rem,8vw,5.6rem);line-height:.95;color:var(--gold2);
+  text-shadow:0 0 34px rgba(242,198,109,.4);font-variant-numeric:tabular-nums}
+.loc-big span{font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;color:#a7f3ea;line-height:1.7}
+.loc-head p{margin:0;color:#d5e6e2;line-height:1.72;max-width:560px;flex:1;min-width:min(320px,100%)}
+.loc-head p strong{color:#fff}
+.loc-route{display:block;width:100%;height:54px;margin-top:10px}
+.loc-route .route{fill:none;stroke-width:2;stroke-linecap:round;stroke-dasharray:2 8;animation:dashMove 1.6s linear infinite}
+.loc-route .route.gold{stroke:rgba(242,198,109,.85)}
+.loc-route .route.teal{stroke:rgba(94,234,212,.7)}
+.loc-route .node{fill:#0b2b33;stroke:var(--gold2);stroke-width:2.5}
+.loc-route .node.teal{stroke:#5eead4}
+.loc-route .hub{fill:var(--gold2);stroke:#fff3d6;stroke-width:2}
+.loc-route .pulse-ring{fill:none;stroke:rgba(242,198,109,.75);stroke-width:1.6;
+  transform-box:fill-box;transform-origin:center;animation:ringPulse 2.9s ease-out infinite}
+.loc-route .pulse-ring.teal{stroke:rgba(94,234,212,.7)}
+.loc-route text{font-family:"Manrope",sans-serif;font-size:10.5px;font-weight:800;letter-spacing:2.2px;fill:#d8ecea}
+.loc-route text.hub-label{fill:var(--gold2)}
+.loc-ticker{overflow:hidden;border-block:1px solid rgba(167,243,234,.18);background:rgba(4,24,30,.35);
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent);
+  mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
+.loc-ticker-track{display:flex;align-items:center;width:max-content;animation:scroll 75s linear infinite}
+.loc-ticker:hover .loc-ticker-track{animation-play-state:paused}
+.loc-ticker-track span{padding:11px 22px;white-space:nowrap;font-weight:700;font-size:.86rem;color:#dcebe8}
+.loc-ticker-track i{color:var(--gold2);font-style:normal}
+.loc-groups{display:grid;grid-template-columns:1.55fr 1fr;gap:0}
+.loc-group{padding:clamp(24px,3.6vw,38px) clamp(24px,4vw,44px)}
+.loc-group:first-child{border-right:1px solid rgba(167,243,234,.16)}
+.loc-side{display:grid;align-content:start}
+.loc-side .loc-group + .loc-group{border-top:1px solid rgba(167,243,234,.16)}
+.loc-group h3{font-size:1.42rem;color:#fff;display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.loc-count{font-family:"Manrope",sans-serif;font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;
+  color:#231603;background:var(--gold2);border-radius:999px;padding:6px 12px}
+.loc-count.teal{background:#5eead4;color:#06302b}
+.loc-group .sub{color:#a9c4c0;line-height:1.6;margin:8px 0 0;font-size:.94rem}
+.loc-list{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:9px}
+.loc-group:first-child .loc-list{grid-template-columns:repeat(2,1fr)}
+.loc-list li{display:flex;align-items:center;gap:12px;font-weight:700;line-height:1.4;color:#e9f4f2;
+  background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.13);border-radius:14px;padding:11px 15px;
+  transition:transform .28s cubic-bezier(.2,.7,.2,1),border-color .28s,background .28s,box-shadow .28s}
+.loc-list li:hover{transform:translateY(-3px);border-color:rgba(242,198,109,.7);background:rgba(242,198,109,.1);
+  box-shadow:0 12px 26px rgba(3,20,26,.45)}
+.loc-dot{flex:none;width:10px;height:10px;border-radius:50%;background:#0b2b33;border:2.5px solid var(--gold2);position:relative}
+.loc-dot.teal{border-color:#5eead4}
+.loc-dot::after{content:"";position:absolute;inset:-7px;border-radius:50%;border:1.5px solid rgba(242,198,109,.65);
+  animation:ringPulse 3.1s ease-out infinite}
+.loc-dot.teal::after{border-color:rgba(94,234,212,.6)}
+.loc-list li:nth-child(3n) .loc-dot::after{animation-delay:1s}
+.loc-list li:nth-child(3n+1) .loc-dot::after{animation-delay:2s}
+html.anim .loc-panel.reveal .loc-list li{opacity:0}
+html.anim .loc-panel.in .loc-list li{animation:popIn .55s cubic-bezier(.2,.7,.2,1) both}
+html.anim .loc-panel.in .loc-list li:nth-child(2){animation-delay:.05s}
+html.anim .loc-panel.in .loc-list li:nth-child(3){animation-delay:.1s}
+html.anim .loc-panel.in .loc-list li:nth-child(4){animation-delay:.15s}
+html.anim .loc-panel.in .loc-list li:nth-child(5){animation-delay:.2s}
+html.anim .loc-panel.in .loc-list li:nth-child(6){animation-delay:.25s}
+html.anim .loc-panel.in .loc-list li:nth-child(7){animation-delay:.3s}
+html.anim .loc-panel.in .loc-list li:nth-child(8){animation-delay:.35s}
+html.anim .loc-panel.in .loc-list li:nth-child(n+9){animation-delay:.4s}
+.loc-foot{padding:20px clamp(24px,4.5vw,48px) clamp(26px,4vw,38px);color:#bcd2cf;line-height:1.7;
+  border-top:1px solid rgba(167,243,234,.16);margin:0}
+.loc-foot strong{color:var(--gold2)}
+@media (max-width:980px){
+  .loc-groups{grid-template-columns:1fr}
+  .loc-group:first-child{border-right:none;border-bottom:1px solid rgba(167,243,234,.16)}
+}
+@media (max-width:640px){
+  .loc-group:first-child .loc-list{grid-template-columns:1fr}
+  .loc-big{gap:12px}
+  .loc-route text{display:none}
+}
+@media print{
+  .loc-ticker,.loc-route{display:none!important}
+  .loc-panel{box-shadow:none}
+}
 </style>
 </head>
 <body>
@@ -548,7 +636,7 @@ footer .logo:hover{transform:scale(1.12) rotate(-3deg)}
     <p class="tag">Procurement · Buyer · UAE</p>
     <button class="burger" id="burger" aria-expanded="false" aria-label="Open menu">☰ Menu</button>
     <nav id="mainNav" aria-label="Main">
-      <a href="#about">About</a><a href="#apex">APEX Group</a><a href="#expertise">Expertise</a><a href="#journey">Journey</a>
+      <a href="#about">About</a><a href="#apex">APEX Group</a><a href="#locations">Locations</a><a href="#expertise">Expertise</a><a href="#journey">Journey</a>
       <a href="#insights">Insights</a><a href="#supplier-portal">Supplier Portal</a><a href="#news">News &amp; Markets</a>
       <a class="li" href="https://www.linkedin.com/in/chandan-sarkar-131893259" target="_blank" rel="noopener">in&nbsp; LinkedIn ↗</a>
     </nav>
@@ -741,6 +829,89 @@ footer .logo:hover{transform:scale(1.12) rotate(-3deg)}
       </div>
     </div>
     <p class="apex-certs"><strong>Certified operations:</strong> ISO 9001:2015 · ISO 22000:2018 · HACCP · ISO 14001:2015 · ISO 45001:2018 — including ADNOC offshore Das, Zirku and Arzanah Islands. <a href="https://apexholding.ae/about/" target="_blank" rel="noopener" style="font-weight:800;color:var(--teal2)">Company details: apexholding.ae ↗</a></p>
+  </div>
+</section>
+
+<section class="section" id="locations" style="padding-top:10px">
+  <div class="wrap">
+    <p class="kicker">One procurement · Every site supplied</p>
+    <h2>Locations I Purchase For</h2>
+    <p class="lede">The route chart at the top of this page ends in Abu Dhabi — but the purchasing does not stop there. From that one hub I buy for every active site below: NPCC camps and vessels, project sites across the Emirates and offshore, and APEX's own operations.</p>
+    <div class="loc-panel">
+      <div class="loc-head">
+        <div class="loc-big"><b data-loc-count="31">31</b><span>Active<br>locations</span></div>
+        <p><strong>31 active locations, one buyer.</strong> Camps, vessels, offshore islands, project sites, kitchens, academy and head office — every one of them supplied through the same procurement function I run for the APEX group.</p>
+      </div>
+      <svg class="loc-route" viewBox="0 0 1200 54" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+        <path id="lr1" class="route gold" d="M70 40 Q420 2 1130 30"/>
+        <path id="lr2" class="route teal" d="M70 40 Q560 54 1130 30"/>
+        <g class="vessel"><circle r="8" fill="rgba(242,198,109,.28)"/><circle r="3.6" fill="#f2c66d"/>
+          <animateMotion dur="12s" repeatCount="indefinite"><mpath href="#lr1"/></animateMotion></g>
+        <g class="vessel"><circle r="7" fill="rgba(94,234,212,.25)"/><circle r="3.2" fill="#5eead4"/>
+          <animateMotion dur="10s" begin="-5s" repeatCount="indefinite"><mpath href="#lr2"/></animateMotion></g>
+        <circle class="pulse-ring" cx="70" cy="40" r="8"/>
+        <circle class="pulse-ring teal" cx="1130" cy="30" r="8" style="animation-delay:1.2s"/>
+        <circle class="hub" cx="70" cy="40" r="7"/>
+        <circle class="node teal" cx="1130" cy="30" r="6"/>
+        <text class="hub-label" x="88" y="44">ABU DHABI HUB</text>
+        <text x="1012" y="16">31 LOCATIONS</text>
+      </svg>
+      <div class="loc-ticker" aria-hidden="true"><div class="loc-ticker-track" id="locTicker"></div></div>
+      <div class="loc-groups">
+        <div class="loc-group">
+          <h3>NPCC Camps &amp; Vessels <span class="loc-count">16 locations</span></h3>
+          <p class="sub">Base camps, jack-up barges and marine vessels — supplied around sailing and mobilisation schedules.</p>
+          <ul class="loc-list">
+            <li><span class="loc-dot"></span>NPCC Mussafah Base Camp</li>
+            <li><span class="loc-dot teal"></span>NPCC SHUJAA 2000</li>
+            <li><span class="loc-dot"></span>NPCC BES SOLAR Vessel</li>
+            <li><span class="loc-dot teal"></span>NPCC ORIENTAL DRAGON</li>
+            <li><span class="loc-dot"></span>NPCC SEP 450</li>
+            <li><span class="loc-dot teal"></span>NPCC SEP 550</li>
+            <li><span class="loc-dot"></span>NPCC SEP 650</li>
+            <li><span class="loc-dot teal"></span>NPCC SEP 750</li>
+            <li><span class="loc-dot"></span>NPCC DLB 750</li>
+            <li><span class="loc-dot teal"></span>NPCC DLB 1000</li>
+            <li><span class="loc-dot"></span>NPCC PLB 648</li>
+            <li><span class="loc-dot teal"></span>NPCC DELMA 2000</li>
+            <li><span class="loc-dot"></span>NPCC DLS 4200</li>
+            <li><span class="loc-dot teal"></span>NPCC Saadiyat</li>
+            <li><span class="loc-dot"></span>NPCC Yas</li>
+            <li><span class="loc-dot teal"></span>NPCC SAFEEN STAR</li>
+          </ul>
+        </div>
+        <div class="loc-side">
+          <div class="loc-group">
+            <h3>Project Sites <span class="loc-count teal">11 locations</span></h3>
+            <p class="sub">Client project camps and offshore sites, from Zirku to Ruwais.</p>
+            <ul class="loc-list">
+              <li><span class="loc-dot teal"></span>BYRNE OXY CAMP</li>
+              <li><span class="loc-dot"></span>PI NPCC RUWAIS</li>
+              <li><span class="loc-dot teal"></span>APEX CENTRAL KITCHEN MFC</li>
+              <li><span class="loc-dot"></span>Target Engineering Project in Zirku</li>
+              <li><span class="loc-dot teal"></span>Jaheziya</li>
+              <li><span class="loc-dot"></span>BYRNE OXY HALIBA</li>
+              <li><span class="loc-dot teal"></span>Overseas Marine Logistics</li>
+              <li><span class="loc-dot"></span>Overseas Marine Logistics - L&amp;T Project</li>
+              <li><span class="loc-dot teal"></span>Petronas</li>
+              <li><span class="loc-dot"></span>CONSOL. CONTRACTORS ENGINEERING LTD ZIRKU</li>
+              <li><span class="loc-dot teal"></span>ADNOC OFFSHORE</li>
+            </ul>
+          </div>
+          <div class="loc-group">
+            <h3>APEX Sites <span class="loc-count">4 locations</span></h3>
+            <p class="sub">Head office, kitchens and academy operations.</p>
+            <ul class="loc-list">
+              <li><span class="loc-dot"></span>APEX CATERING - HO</li>
+              <li><span class="loc-dot teal"></span>Apex Kitchen - CWRC</li>
+              <li><span class="loc-dot"></span>APEX ACADEMY</li>
+              <li><span class="loc-dot teal"></span>NEMO</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <p class="loc-foot">Every location above is an active purchasing destination — <strong>16 NPCC camps &amp; vessels + 11 project sites + 4 APEX sites = 31 locations</strong> kept supplied, requisition to settlement, from Abu Dhabi.</p>
+    </div>
   </div>
 </section>
 
@@ -995,6 +1166,12 @@ var places=['Das Island','Zirku Island','Arzanah Island','Marine Barges','Remote
 var seq=places.map(function(p){return '<span>'+p+' <i>◆</i></span>';}).join('');
 document.getElementById('marquee').innerHTML=seq+seq;
 
+var locNames=[].slice.call(document.querySelectorAll('#locations .loc-list li')).map(function(li){
+  return li.textContent.trim();
+});
+var locSeq=locNames.map(function(n){return '<span>'+n+' <i>◆</i></span>';}).join('');
+document.getElementById('locTicker').innerHTML=locSeq+locSeq;
+
 var counted=false;
 function runCounters(){
   if(counted) return; counted=true;
@@ -1167,6 +1344,8 @@ var QA=[
   a:'Certificates & Training on this page: AI Tools & Claude Workshop (be10x, 9 December 2026); Basic H2S Training OPITO code 9014 (28 May 2023, expired 27 May 2025 — refresher required); Diploma in Information Technology Application, Grade A (2015); and Certificate in Information Technology Application, Grade A (2011). His Higher Secondary (Vocational) in Engineering & Technology, Grade B+ (2014), is listed under Education.'},
  {q:'Tell me about APEX and his monthly purchasing',k:['apex','company','monthly','million','3.8','volume','group'],
   a:'APEX Investment P.S.C is a diversified UAE investment holding company listed on the Abu Dhabi Securities Exchange (ADX) since early 2022, headquartered at Al Wahda Commercial Tower, Abu Dhabi. Its services span APEX Catering & Support Services, Facility Management, Laundry Services, Academy and Energy. Chandan runs one procurement function purchasing for all of them — AED 3.8 million+ every month, around 590 purchase orders a month in SAP Business ByDesign (Oct–Dec 2026 average). More at apexholding.ae/about.'},
+ {q:'Which locations does he purchase for?',k:['locations','sites','npcc','vessels','31'],
+  a:'Chandan purchases for 31 active locations: 16 NPCC camps and vessels (Mussafah Base Camp, SHUJAA 2000, the SEP and DLB barges, SAFEEN STAR and more), 11 project sites including ADNOC OFFSHORE, Target Engineering Project in Zirku, BYRNE OXY camps, Petronas and Overseas Marine Logistics, and 4 APEX sites including APEX CATERING - HO and APEX ACADEMY. The full list is in the Locations section of this page.'},
  {q:'How do I contact him?',k:['contact','email','reach','cv','resume','phone','call','number','mobile'],
   a:'Call Chandan on +971 56 144 0803, connect on LinkedIn — www.linkedin.com/in/chandan-sarkar-131893259 — or email sarkarchandan406@gmail.com. References are available on request.'}
 ];
@@ -1214,7 +1393,7 @@ document.getElementById('chatForm').addEventListener('submit',function(e){
   if(!reduced&&'IntersectionObserver' in window){
     document.documentElement.classList.add('anim');
     var sel='.section .kicker,.section h2,.section .lede,.portal,.connect,.card,.cert,.insight,'+
-            '.news-card,.photo-card,.job,.ind,.step,.step-detail,.big-quote,.chips,.apex-panel,.apex-service,.apex-role';
+            '.news-card,.photo-card,.job,.ind,.step,.step-detail,.big-quote,.chips,.apex-panel,.apex-service,.apex-role,.loc-panel';
     var els=[].slice.call(document.querySelectorAll(sel)).filter(function(el){
       return el.classList.contains('portal')||el.classList.contains('connect')||!el.closest('.portal,.connect');
     });
@@ -1318,6 +1497,21 @@ document.getElementById('chatForm').addEventListener('submit',function(e){
     Object.keys(navLinks).forEach(function(id){
       var s=document.getElementById(id); if(s) navIO.observe(s);
     });
+  }
+
+  /* Locations counter: counts to 31 when the supply chart scrolls into view */
+  var locCount=document.querySelector('[data-loc-count]');
+  if(locCount&&!reduced&&'IntersectionObserver' in window){
+    var locIO=new IntersectionObserver(function(en){
+      if(!en[0].isIntersecting) return;
+      locIO.disconnect();
+      var to=+locCount.dataset.locCount,start=null;
+      function frame(t){ if(!start)start=t; var p=Math.min((t-start)/1400,1);
+        locCount.textContent=Math.round(to*(1-Math.pow(1-p,3)));
+        if(p<1) requestAnimationFrame(frame); }
+      requestAnimationFrame(frame);
+    },{threshold:.35});
+    locIO.observe(locCount);
   }
 
   /* Subtle 3D tilt on highlight + certificate cards (fine pointers only) */
