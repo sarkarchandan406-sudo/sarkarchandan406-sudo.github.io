@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://sarkarchandan406-sudo.github.io/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://sarkarchandan406-sudo.github.io/</loc>
+    <image:image>
+      <image:loc>https://sarkarchandan406-sudo.github.io/chandan-sarkar.jpg</image:loc>
+      <image:title>Chandan Sarkar — Senior Procurement Officer &amp; Buyer, Abu Dhabi</image:title>
+      <image:caption>Chandan Sarkar, Senior Procurement Officer and Buyer based in Abu Dhabi, UAE</image:caption>
+    </image:image>
+  </url>
 </urlset>
